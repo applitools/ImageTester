@@ -29,3 +29,5 @@ ds-bundle/
 .design-sync/.cache/
 .design-sync/learnings/
 .design-sync/node_modules
+# Logs from local runs can contain API keys and upload URLs; never commit them.
+*.log
